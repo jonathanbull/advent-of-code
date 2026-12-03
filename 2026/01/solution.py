@@ -3,10 +3,8 @@ from collections import Counter
 
 ids = []
 
-with open('input.txt', 'r') as fd:
-    reader = csv.reader(fd)
-    for row in reader:
-        ids.append(int(row[0]))
+with open('input.txt') as file:
+    ids = [int(line.rstrip()) for line in file]
 
 ordered_ids = Counter(ids).most_common()
 solution_1 = ordered_ids[0][0] * ordered_ids[1][0] * ordered_ids[2][0]
