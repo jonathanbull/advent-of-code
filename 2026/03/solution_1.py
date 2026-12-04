@@ -12,7 +12,6 @@ for y, row in enumerate(grid[:-1]):
     y_length = len(grid)
 
     for x, col1 in enumerate(row[:-1]):
-
         if col1 == '#' and x < x_length:
             print('Corner found at {},{}'.format(x, y))
             for xr in range(x+1, x_length):
